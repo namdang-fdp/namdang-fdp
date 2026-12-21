@@ -21,7 +21,7 @@ I'm a **Fullstack Developer** who enjoys turning complex requirements into clean
 - 🏗️ Care about **code quality**, **architecture** and **long-term maintainability**
 - ⚙️ Comfortable across **backend-heavy systems** and **modern frontend stacks**
 - 🧭 Prefer **simple, explicit solutions** over clever but fragile ones
-- 🖥️ Also build **desktop developer tools** in Go and Rust, and live in **Neovim + Arch Linux**
+- 🖥️ Also build **desktop developer tools** in Go, and live in **Neovim + Arch Linux**
 - 🔧 Always improving tooling, workflows and developer experience
 
 ---
@@ -31,10 +31,10 @@ I'm a **Fullstack Developer** who enjoys turning complex requirements into clean
 **Languages**
 
 <p>
-<img src="https://skillicons.dev/icons?i=java,ts,js,go,rust,python,cpp,lua,bash&theme=dark" alt="languages" />
+<img src="https://skillicons.dev/icons?i=java,ts,go,python,bash&theme=dark" alt="languages" />
 </p>
 
-**Frameworks · Frontend · Desktop**
+**Frameworks · Frontend**
 
 <p>
 <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
@@ -44,14 +44,12 @@ I'm a **Fullstack Developer** who enjoys turning complex requirements into clean
 <img src="https://img.shields.io/badge/shadcn/ui-000000?style=for-the-badge&logo=shadcnui&logoColor=white" alt="shadcn/ui" />
 <img src="https://img.shields.io/badge/TanStack%20Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white" alt="TanStack Query" />
 <img src="https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white" alt="Zod" />
-<img src="https://img.shields.io/badge/Tauri-24C8DB?style=for-the-badge&logo=tauri&logoColor=white" alt="Tauri" />
-<img src="https://img.shields.io/badge/Wails-DF0000?style=for-the-badge&logoColor=white" alt="Wails" />
 </p>
 
 **Data · Cloud · DevOps**
 
 <p>
-<img src="https://skillicons.dev/icons?i=postgres,redis,aws,docker,githubactions,jenkins,linux,git&theme=dark" alt="infrastructure" />
+<img src="https://skillicons.dev/icons?i=postgres,redis,aws,docker,githubactions,linux,git&theme=dark" alt="infrastructure" />
 </p>
 
 **Workflow**
