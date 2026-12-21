@@ -52,6 +52,17 @@ I'm a **Fullstack Developer** who enjoys turning complex requirements into clean
 <img src="https://skillicons.dev/icons?i=postgres,redis,aws,docker,githubactions,linux,git&theme=dark" alt="infrastructure" />
 </p>
 
+**AI-assisted development**
+
+<p>
+<img src="https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Code" />
+<img src="https://img.shields.io/badge/Codex-412991?style=for-the-badge&logo=openai&logoColor=white" alt="Codex" />
+<img src="https://img.shields.io/badge/Orca-000000?style=for-the-badge" alt="Orca" />
+<img src="https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="MCP" />
+</p>
+
+Building with LLMs: API integration, RAG, and speech (STT / TTS).
+
 **Workflow**
 
 <p>
