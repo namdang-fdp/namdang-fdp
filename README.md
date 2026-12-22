@@ -12,6 +12,11 @@
   <a href="https://github.com/namdang-fdp/resume"><img src="https://img.shields.io/badge/Resume-181717?style=for-the-badge&logo=github&logoColor=white" alt="Resume" /></a>
 </p>
 
+<p align="center">
+  <a href="assets/intro.mp4"><img src="assets/intro.webp" width="100%" alt="Animated intro set on a Hyprland desktop: Nam Dang, Fullstack Developer. Works across the API, the cloud and the screen. Projects: Band Up and RoleCue. Open source: WHY, PortBeacon, Inkdot and caelestia-mystic." /></a><br/>
+  <sub>Click for the version with sound.</sub>
+</p>
+
 ---
 
 ## 👨‍💻 About
