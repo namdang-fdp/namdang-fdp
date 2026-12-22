@@ -6,7 +6,7 @@
     "studio": "remotion studio",
     "audio": "node scripts/gen-audio.mjs",
     "render": "npm run audio && remotion render src/index.ts Intro ../assets/intro.mp4 --crf 18",
-    "webp": "ffmpeg -y -i ../assets/intro.mp4 -v error -an -vf scale=1000:-1:flags=lanczos -c:v libwebp_anim -q:v 72 -compression_level 4 -loop 0 ../assets/intro.webp"
+    "webp": "ffmpeg -y -i ../assets/intro.mp4 -v error -an -vf scale=1000:-1:flags=lanczos -c:v libwebp_anim -q:v 86 -compression_level 4 -loop 0 ../assets/intro.webp"
   },
   "dependencies": {
     "@remotion/cli": "4.0.551",
