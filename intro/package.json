@@ -1,0 +1,24 @@
+{
+  "name": "profile-intro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "studio": "remotion studio",
+    "audio": "node scripts/gen-audio.mjs",
+    "render": "npm run audio && remotion render src/index.ts Intro ../assets/intro.mp4 --crf 18",
+    "webp": "ffmpeg -y -i ../assets/intro.mp4 -v error -an -vf scale=1000:-1:flags=lanczos -c:v libwebp_anim -q:v 72 -compression_level 4 -loop 0 ../assets/intro.webp"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.551",
+    "@remotion/fonts": "4.0.551",
+    "@remotion/media": "4.0.551",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.551",
+    "simple-icons": "16.41.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "typescript": "^7.1.2"
+  }
+}
